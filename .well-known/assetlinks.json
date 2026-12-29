@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.yazilimgezegenim.twa",
+        "sha256_cert_fingerprints": ["26:43:45:1E:9F:AB:E1:F7:50:44:F4:03:C4:DD:22:0F:EE:88:8C:85:AE:EF:62:41:EF:F5:85:5E:CC:4A:45:21"]
+      }
+    }]
